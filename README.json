@@ -16,7 +16,7 @@
             "language": "JavaScript",
             "license": "MIT",
             "last_commit": "2026-11-30T17:53:16Z",
-            "open_issues": 461,
+            "open_issues": 462,
             "owner": "gatsbyjs",
             "repo": "gatsby",
             "stars": 55919,
@@ -456,7 +456,7 @@
                 "open_issues": 118,
                 "owner": "graphql-python",
                 "repo": "graphene",
-                "stars": 8241,
+                "stars": 8242,
                 "topics": [
                   "framework",
                   "graphene",
@@ -1140,8 +1140,8 @@
                 "id": 122234816,
                 "language": "JavaScript",
                 "license": "NOASSERTION",
-                "last_commit": "2026-12-01T19:14:00Z",
-                "open_issues": 11,
+                "last_commit": "2026-12-02T19:38:52Z",
+                "open_issues": 12,
                 "owner": "vojtechruz",
                 "repo": "vojtechruzicka-blog",
                 "stars": 13,
@@ -1456,7 +1456,7 @@
                 "id": 266415869,
                 "language": "TypeScript",
                 "license": null,
-                "last_commit": "2026-11-14T18:51:36Z",
+                "last_commit": "2026-12-02T01:05:43Z",
                 "open_issues": 6,
                 "owner": "peterpme",
                 "repo": "peterpme.github.io",
@@ -1605,7 +1605,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-12-02T00:10:29.155Z",
+    "last_updated": "2026-12-03T05:26:23.385Z",
     "original_repository_info": {
       "archived": false,
       "description": "⚛️ 📄 🚀 Awesome list for the mighty Gatsby.js, a blazing fast React static site generator.",
